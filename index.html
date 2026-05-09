@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Paws – Trusted Pet Care Services</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">🐾</span> Happy Paws
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="#adoption">Adoption</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary btn-nav">Book Now 🐾</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="badge">🐾 Trusted Pet Care Services</span>
+        <h1>We Care For<br/><span class="accent">Your Pets</span> <span class="heart-icon">🌿</span></h1>
+        <p>Happy Paws provides loving care, expert services, and a happy home for your furry friends.</p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-primary">Our Services 🐾</a>
+          <a href="#contact" class="btn btn-outline">Contact Us <i class="fa fa-arrow-up-right-from-square"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-icon">🐾</span><strong>10+</strong><span>Years Experience</span></div>
+          <div class="stat"><span class="stat-icon">🌿</span><strong>2K+</strong><span>Happy Pets</span></div>
+          <div class="stat"><span class="stat-icon">😊</span><strong>1K+</strong><span>Happy Clients</span></div>
+        </div>
+      </div>
+      <div class="hero-image-wrap">
+        <div class="hero-blob"></div>
+        <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600&q=80" alt="Happy Cat" class="hero-img" onerror="this.src='https://placehold.co/500x420/e0f7f1/2dbe8e?text=Happy+Cats'"/>
+        <div class="paw-deco paw1">🐾</div>
+        <div class="paw-deco paw2">🌿</div>
+        <div class="paw-deco paw3">🐾</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-tag">🐾 Our Services</p>
+      <h2 class="section-title">Premium Care For Your Pets</h2>
+      <p class="section-sub">We offer a wide range of services to ensure your pets stay healthy, happy, and loved.</p>
+      <div class="services-grid">
+        <div class="service-card" style="--card-accent:#e0f7f1; --btn-color:#2dbe8e;">
+          <div class="service-img-wrap" style="background:#e0f7f1;">
+            <img src="https://images.unsplash.com/photo-1472491235688-bdc81a63246e?w=300&q=80" alt="Grooming" onerror="this.src='https://placehold.co/260x160/e0f7f1/2dbe8e?text=Grooming'"/>
+            <span class="card-paw" style="color:#2dbe8e;">🐾</span>
+          </div>
+          <h3>Grooming</h3>
+          <p>Professional grooming to keep your pet clean, fresh, and fabulous.</p>
+          <a href="#" class="card-link" style="color:#2dbe8e;">Learn More <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" style="--card-accent:#fff3e0; --btn-color:#f97316;">
+          <div class="service-img-wrap" style="background:#fff3e0;">
+            <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=300&q=80" alt="Training" onerror="this.src='https://placehold.co/260x160/fff3e0/f97316?text=Training'"/>
+            <span class="card-paw" style="color:#f97316;">🐾</span>
+          </div>
+          <h3>Training</h3>
+          <p>Positive training methods to build good behavior and strong bonds.</p>
+          <a href="#" class="card-link" style="color:#f97316;">Learn More <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" style="--card-accent:#fce4ec; --btn-color:#e91e8c;">
+          <div class="service-img-wrap" style="background:#fce4ec;">
+            <img src="https://images.unsplash.com/photo-1559190394-df5a28aab5c5?w=300&q=80" alt="Vet Checkup" onerror="this.src='https://placehold.co/260x160/fce4ec/e91e8c?text=Vet+Checkup'"/>
+            <span class="card-paw" style="color:#e91e8c;">🐾</span>
+          </div>
+          <h3>Vet Checkup</h3>
+          <p>Complete health checkups and consultations for a healthy life.</p>
+          <a href="#" class="card-link" style="color:#e91e8c;">Learn More <i class="fa fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card" style="--card-accent:#fffde7; --btn-color:#f9a825;">
+          <div class="service-img-wrap" style="background:#fffde7;">
+            <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=300&q=80" alt="Boarding" onerror="this.src='https://placehold.co/260x160/fffde7/f9a825?text=Boarding'"/>
+            <span class="card-paw" style="color:#f9a825;">🐾</span>
+          </div>
+          <h3>Boarding</h3>
+          <p>Safe, comfortable, and fun stays while you're away.</p>
+          <a href="#" class="card-link" style="color:#f9a825;">Learn More <i class="fa fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ADOPTION ========== -->
+  <section class="adoption" id="adoption">
+    <div class="container">
+      <div class="adoption-header">
+        <div>
+          <p class="section-tag">🐾 Adoption</p>
+          <h2 class="section-title left">Give A Pet A Loving Home <span>🌿</span></h2>
+          <p class="section-sub left">Adopt a pet and make a new best friend for life.</p>
+        </div>
+        <a href="#" class="btn btn-primary">View All Pets 🐾</a>
+      </div>
+      <div class="pets-grid pets-grid-6">
+
+        <!-- Cat Luna -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#e0f7f1;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1561948955-570b270e7c36?w=300&q=80" alt="Luna" onerror="this.src='https://placehold.co/260x200/e0f7f1/2dbe8e?text=Luna'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Luna 🐱</h4>
+            <p class="pet-meta">2 Months &bull; Female &bull; Cat</p>
+            <a href="#" class="btn btn-adopt" style="background:#2dbe8e;">Adopt Me</a>
+          </div>
+        </div>
+
+        <!-- Cat Milo -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#fff3e0;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1548546738-8509cb246ed3?w=300&q=80" alt="Milo" onerror="this.src='https://placehold.co/260x200/fff3e0/f97316?text=Milo'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Milo 🐱</h4>
+            <p class="pet-meta">4 Months &bull; Male &bull; Cat</p>
+            <a href="#" class="btn btn-adopt" style="background:#f97316;">Adopt Me</a>
+          </div>
+        </div>
+
+        <!-- Rabbit Coco -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#fce4ec;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1535241749838-299277b6305f?w=300&q=80" alt="Coco" onerror="this.src='https://placehold.co/260x200/fce4ec/e91e8c?text=Coco'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Coco 🐰</h4>
+            <p class="pet-meta">3 Months &bull; Female &bull; Rabbit</p>
+            <a href="#" class="btn btn-adopt" style="background:#e91e8c;">Adopt Me</a>
+          </div>
+        </div>
+
+        <!-- Parrot Rio -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#e8f5e9;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=300&q=80" alt="Rio" onerror="this.src='https://placehold.co/260x200/e8f5e9/2dbe8e?text=Rio'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Rio 🦜</h4>
+            <p class="pet-meta">1 Year &bull; Male &bull; Parrot</p>
+            <a href="#" class="btn btn-adopt" style="background:#43a047;">Adopt Me</a>
+          </div>
+        </div>
+
+        <!-- Cat Nala -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#fffde7;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1596854407944-bf87f6fdd49e?w=300&q=80" alt="Nala" onerror="this.src='https://placehold.co/260x200/fffde7/f9a825?text=Nala'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Nala 🐱</h4>
+            <p class="pet-meta">3 Months &bull; Female &bull; Cat</p>
+            <a href="#" class="btn btn-adopt" style="background:#f9a825;">Adopt Me</a>
+          </div>
+        </div>
+
+        <!-- Turtle Shell -->
+        <div class="pet-card">
+          <div class="pet-img-wrap" style="background:#e0f2f1;">
+            <span class="available-badge">Available</span>
+            <button class="wish-btn"><i class="far fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=300&q=80" alt="Shell" onerror="this.src='https://placehold.co/260x200/e0f2f1/00897b?text=Shell'"/>
+          </div>
+          <div class="pet-info">
+            <h4>Shell 🐢</h4>
+            <p class="pet-meta">6 Months &bull; Male &bull; Turtle</p>
+            <a href="#" class="btn btn-adopt" style="background:#00897b;">Adopt Me</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST STRIP ========== -->
+  <section class="trust-strip" id="gallery">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon">🛡️</div>
+        <div>
+          <strong>Safe &amp; Secure</strong>
+          <p>Your pet's safety is our top priority and happiness.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🐾</div>
+        <div>
+          <strong>Loving Care</strong>
+          <p>We treat every pet like our own.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">👨‍⚕️</div>
+        <div>
+          <strong>Expert Team</strong>
+          <p>Trained professionals you can trust.</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏆</div>
+        <div>
+          <strong>Quality Service</strong>
+          <p>High-quality care for a happy and healthy pet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REVIEWS ========== -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <p class="section-tag">🐾 Reviews</p>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">Hear from the families who trust us with their furry friends.</p>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Amazing experience! The grooming team is so gentle with my cat. Highly recommended!"</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1561948955-570b270e7c36?w=80&q=80" alt="Luna the cat"/>
+            <span><strong>Sarah M.</strong><br/>Cat Owner</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"My rabbit loves the boarding service here. The staff treats every pet with so much love."</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1535241749838-299277b6305f?w=80&q=80" alt="Coco the rabbit"/>
+            <span><strong>James L.</strong><br/>Rabbit Owner</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"The vet checkup was thorough and very professional. My parrot is healthier than ever!"</p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=80&q=80" alt="Rio the parrot"/>
+            <span><strong>Emily R.</strong><br/>Parrot Owner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <div class="cta-pet">
+        <img src="https://images.unsplash.com/photo-1548546738-8509cb246ed3?w=300&q=80" alt="Cute Cat" onerror="this.src='https://placehold.co/220x200/e0f7f1/2dbe8e?text=Cute+Pet'"/>
+      </div>
+      <div class="cta-text">
+        <h2>Ready To Pamper Your Pet?</h2>
+        <p>Book an appointment today and give your pet the best care they deserve.</p>
+        <a href="#contact" class="btn btn-primary">Book An Appointment 🐾</a>
+      </div>
+      <div class="cta-badge">We 🌿 Pets</div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <p class="section-tag">🐾 Contact</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-sub">Have a question or want to book? We'd love to hear from you.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item"><i class="fa fa-phone"></i><span>+1 234-567-8900</span></div>
+          <div class="contact-item"><i class="fa fa-envelope"></i><span>info@happypaws.com</span></div>
+          <div class="contact-item"><i class="fa fa-location-dot"></i><span>123 Pet Care Lane, Paws City, PC 12345</span></div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="4" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message <i class="fa fa-paper-plane"></i></button>
+          <p class="form-success" id="formSuccess">✅ Message sent! We'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo footer-logo">🐾 Happy Paws</div>
+        <p>We are passionate about pets and dedicated to providing the best care and happiness.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#adoption">Adoption</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#">Grooming</a></li>
+          <li><a href="#">Training</a></li>
+          <li><a href="#">Vet Checkup</a></li>
+          <li><a href="#">Boarding</a></li>
+          <li><a href="#">Pet Spa</a></li>
+          <li><a href="#">Pet Sitting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><i class="fa fa-phone"></i> +1 234-567-8900</li>
+          <li><i class="fa fa-envelope"></i> info@happypaws.com</li>
+          <li><i class="fa fa-location-dot"></i> 123 Pet Care Lane, Paws City, PC 12345</li>
+        </ul>
+        <h4 style="margin-top:1.5rem;">Newsletter</h4>
+        <p style="font-size:0.85rem;margin-bottom:.75rem;">Subscribe for pet care tips, updates, and special offers.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email" />
+          <button class="btn btn-primary btn-sm"><i class="fa fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Happy Paws. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
